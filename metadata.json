@@ -1,0 +1,6 @@
+{
+  "name": "Volleyball Draft Manager",
+  "description": "An automated Wheel of Names draft manager for volleyball tournaments, featuring rotating starting picks across roles and formatted social media pubmats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
